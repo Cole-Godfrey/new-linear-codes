@@ -5486,3 +5486,15 @@
 9 130 10 97 largewit best known vol. 1, zenodo 25636039
 9 130 13 90 quantavane (per kriebel list)
 9 130 14 89 crawford tier 2 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3 108 8 66 follows from codes above: concatenation gf(9) [27,4,22] with [4,2,3]
+3 112 8 69 follows from codes above: concatenation gf(9) [28,4,23] with [4,2,3]
+3 116 8 72 follows from codes above: concatenation gf(9) [29,4,24] with [4,2,3]
+4 130 99 12 follows from codes above: u|u+v [65,55,6] [65,44,12]
+7 99 7 75 follows from codes above: side by side [47,7,35] [52,7,40]
+7 99 8 73 follows from codes above: side by side [46,8,33] [53,8,40]
+7 99 10 69 follows from codes above: side by side [44,10,29] [55,10,40]
+7 100 7 76 follows from codes above: side by side [48,7,36] [52,7,40]
+7 100 8 74 follows from codes above: side by side [47,8,34] [53,8,40]
+7 100 10 70 follows from codes above: side by side [45,10,30] [55,10,40]
+9 110 4 95 follows from codes above: side by side [28,4,23] [82,4,72]
+9 111 4 96 follows from codes above: side by side [29,4,24] [82,4,72]

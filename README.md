@@ -63,7 +63,8 @@ the search improved 317 entries in all. for the other 274 someone else had alrea
 what "new" means here: not in the table at codetables.de, and not in any public list of new
 codes i could find. 2026 brought many such lists, on arxiv, zenodo and github, and most of
 their codes are not in the table yet. `data/known_extra.txt` has the entries of about 45 of
-them, each with its source.
+them, each with its source, and the entries that follow from those by combining two codes
+(`scripts/combine.py`).
 
 two things could not be checked. the table has a backlog of submissions that are not public,
 and chen's database of quasi-twisted codes was offline.
