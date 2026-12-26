@@ -253,3 +253,6 @@ results/codes/q4_n141_k12_d87.txt: q=4 n=141 k=12 d=87 words of that weight=3780
 results/codes/q4_n142_k12_d88.txt: q=4 n=142 k=12 d=88 words of that weight=11655
 results/codes/q4_n155_k11_d99.txt: q=4 n=155 k=11 d=99 words of that weight=7812
 results/codes/q4_n156_k11_d100.txt: q=4 n=156 k=11 d=100 words of that weight=12927
+results/codes/q4_n175_k12_d111.txt: q=4 n=175 k=12 d=111 words of that weight=11760
+results/codes/q4_n176_k12_d112.txt: q=4 n=176 k=12 d=112 words of that weight=17115
+results/codes/q4_n177_k12_d112.txt: q=4 n=177 k=12 d=112 words of that weight=5355

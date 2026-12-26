@@ -219,13 +219,18 @@ q	n	k	d	table_lower	table_upper	from	how	note
 4	171	15	103	102	114	q4_n171_k15_d103	direct	known: largewit best known vol. 1, zenodo 25636039
 4	172	15	104	102	115	q4_n172_k15_d104	direct	known: largewit best known vol. 1, zenodo 25636039
 4	173	10	113	112	122	q4_n173_k10_d113	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	173	12	109	108	119	q4_n175_k12_d111	puncture+puncture	
 4	173	15	104	103	116	q4_n173_k15_d104	direct	known: largewit best known vol. 1, zenodo 25636039
 4	174	10	114	113	123	q4_n174_k10_d114	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	174	12	110	109	120	q4_n175_k12_d111	puncture	
 4	174	16	102	101	116	q4_n174_k16_d102	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
 4	175	10	115	114	124	q4_n175_k10_d115	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	175	12	111	110	121	q4_n175_k12_d111	direct	
 4	176	10	116	114	124	q4_n176_k10_d116	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	176	12	112	110	121	q4_n176_k12_d112	direct	
 4	176	15	105	104	118	q4_n176_k15_d105	direct	known: largewit best known vol. 1, zenodo 25636039
 4	177	10	116	115	125	q4_n177_k10_d116	direct	known: largewit best known vol. 1, zenodo 25636039
+4	177	12	112	111	122	q4_n177_k12_d112	direct	
 4	179	14	109	108	122	q4_n179_k14_d109	direct	known: largewit best known vol. 1, zenodo 25636039
 4	180	14	110	108	122	q4_n180_k14_d110	direct	known: largewit best known vol. 1, zenodo 25636039
 4	181	13	113	112	124	q4_n182_k13_d114	puncture	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)

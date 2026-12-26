@@ -10,7 +10,7 @@ share no code.
 
 ## the codes
 
-43 table entries are improved by a code that nobody else has posted. 33 of them by a code in this repo, the other 10 by shortening, puncturing or padding one of those codes or taking a subcode.
+48 table entries are improved by a code that nobody else has posted. 36 of them by a code in this repo, the other 12 by shortening, puncturing or padding one of those codes or taking a subcode.
 
 | field | n | k | d | table had | upper bound | from |
 |---|---|---|---|---|---|---|
@@ -45,6 +45,11 @@ share no code.
 | gf(4) | 156 | 11 | 100 | 98 | 108 | search |
 | gf(4) | 141 | 12 | 87 | 86 | 96 | search |
 | gf(4) | 142 | 12 | 88 | 87 | 97 | search |
+| gf(4) | 173 | 12 | 109 | 108 | 119 | puncture+puncture of n175 k12 d111 |
+| gf(4) | 174 | 12 | 110 | 109 | 120 | puncture of n175 k12 d111 |
+| gf(4) | 175 | 12 | 111 | 110 | 121 | search |
+| gf(4) | 176 | 12 | 112 | 110 | 121 | search |
+| gf(4) | 177 | 12 | 112 | 111 | 122 | search |
 | gf(4) | 50 | 14 | 23 | 22 | 28 | search |
 | gf(4) | 61 | 14 | 30 | 29 | 36 | shorten of n62 k15 d30 |
 | gf(4) | 147 | 14 | 87 | 86 | 98 | search |
@@ -58,7 +63,7 @@ share no code.
 | gf(8) | 30 | 7 | 20 | 19 | 21 | search |
 | gf(8) | 128 | 10 | 94 | 93 | 104 | search |
 
-the search improved 317 entries in all. for the other 274 someone else had already posted a code at least as good, so they are left out here. `results/improved.tsv` has all of them, and its last column names the earlier source.
+the search improved 322 entries in all. for the other 274 someone else had already posted a code at least as good, so they are left out here. `results/improved.tsv` has all of them, and its last column names the earlier source.
 
 what "new" means here: not in the table at codetables.de, and not in any public list of new
 codes i could find. 2026 brought many such lists, on arxiv, zenodo and github, and most of
