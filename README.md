@@ -10,7 +10,7 @@ share no code.
 
 ## the codes
 
-48 table entries are improved by a code that nobody else has posted. 36 of them by a code in this repo, the other 12 by shortening, puncturing or padding one of those codes or taking a subcode.
+49 table entries are improved by a code that nobody else has posted. 37 of them by a code in this repo, the other 12 by shortening, puncturing or padding one of those codes or taking a subcode.
 
 | field | n | k | d | table had | upper bound | from |
 |---|---|---|---|---|---|---|
@@ -20,6 +20,7 @@ share no code.
 | gf(3) | 174 | 12 | 99 | 98 | 107 | search |
 | gf(3) | 50 | 13 | 22 | 21 | 25 | search |
 | gf(3) | 165 | 13 | 91 | 90 | 100 | search |
+| gf(3) | 243 | 13 | 140 | 138 | 151 | search |
 | gf(3) | 47 | 14 | 19 | 18 | 22 | search |
 | gf(3) | 50 | 14 | 21 | 20 | 24 | search |
 | gf(3) | 63 | 14 | 28 | 27 | 33 | search |
@@ -63,7 +64,7 @@ share no code.
 | gf(8) | 30 | 7 | 20 | 19 | 21 | search |
 | gf(8) | 128 | 10 | 94 | 93 | 104 | search |
 
-the search improved 322 entries in all. for the other 274 someone else had already posted a code at least as good, so they are left out here. `results/improved.tsv` has all of them, and its last column names the earlier source.
+the search improved 323 entries in all. for the other 274 someone else had already posted a code at least as good, so they are left out here. `results/improved.tsv` has all of them, and its last column names the earlier source.
 
 what "new" means here: not in the table at codetables.de, and not in any public list of new
 codes i could find. 2026 brought many such lists, on arxiv, zenodo and github, and most of

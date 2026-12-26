@@ -18,6 +18,8 @@ ap.add_argument("--jobs", type=int, default=4)
 ap.add_argument("--time", type=float, default=60)
 ap.add_argument("--seeds", default="2,3,4")
 ap.add_argument("--slack", type=int, default=0)
+ap.add_argument("--kmin", type=int, default=0)
+ap.add_argument("--kmax", type=int, default=1000)
 ap.add_argument("--maxsize", type=int, default=3000000)
 ap.add_argument("--maxdelta", type=int, default=6)
 ap.add_argument("--kaux", type=int, default=2)
@@ -33,7 +35,7 @@ for l in open(bounds):
     n, k, lo, hi = map(int, l.split())
     lb[(n, k)] = lo
 
-close = set()
+close = {}  # (k, family, blocks) -> (how close it came, number of classes)
 for log in a.logs:
     for l in open(log, errors="replace"):
         if not l.startswith(("RES", "CODE")):
@@ -48,12 +50,17 @@ for log in a.logs:
         n, k = int(f["n"]), int(f["k"])
         d = int(f["best"] if l.startswith("RES") else f["d"])
         ell = int(f["ell"]) - (f.get("how") == "local+scan")
-        if (n, k) in lb and d >= lb[(n, k)] - a.slack and ell >= 2:
-            close.add((k, f["fam"], ell))
+        if (n, k) in lb and d >= lb[(n, k)] - a.slack and ell >= 2 and a.kmin <= k <= a.kmax:
+            key = (k, f["fam"], ell)
+            gap = d - lb[(n, k)]
+            if key not in close or gap > close[key][0]:
+                close[key] = (gap, int(f.get("classes", 0)))
 
 donefile = a.out + ".done"
 done = set(l.strip() for l in open(donefile)) if os.path.exists(donefile) else set()
-tasks = [(k, fam, ell, s) for (k, fam, ell) in sorted(close) for s in a.seeds.split(",")
+# closest first, small class groups first
+order = sorted(close, key=lambda key: (-close[key][0], close[key][1], key))
+tasks = [(k, fam, ell, s) for s in a.seeds.split(",") for (k, fam, ell) in order
          if f"{k} {fam} {ell} {s}" not in done]
 print(f"{len(close)} close runs, {len(tasks)} tasks", file=sys.stderr, flush=True)
 if a.dry:

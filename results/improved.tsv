@@ -160,7 +160,8 @@ q	n	k	d	table_lower	table_upper	from	how	note
 3	225	13	129	128	139	q3_n225_k13_d129	direct	known: largewit best known vol. 1, zenodo 25636039
 3	226	13	129	128	140	q3_n226_k13_d129	direct	known: github liuxiu025/linear-code-records-gf3-gf4
 3	227	13	129	128	141	q3_n227_k13_d129	direct	known: largewit best known vol. 1, zenodo 25636039
-3	243	13	139	138	151	q3_n243_k13_d139	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	242	13	139	138	151	q3_n243_k13_d140	puncture	known: largewit best known vol. 1, zenodo 25636039
+3	243	13	140	138	151	q3_n243_k13_d140	direct	
 4	39	10	20	19	22	q4_n39_k10_d20	direct	known: yu, zhu, discrete math. 2024
 4	49	13	23	22	28	q4_n49_k13_d23	direct	known: yu, zhu, discrete math. 2024
 4	50	13	24	23	28	q4_n50_k13_d24	direct	known: yu, zhu, discrete math. 2024

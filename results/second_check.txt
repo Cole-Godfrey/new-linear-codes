@@ -256,3 +256,4 @@ results/codes/q4_n156_k11_d100.txt: q=4 n=156 k=11 d=100 words of that weight=12
 results/codes/q4_n175_k12_d111.txt: q=4 n=175 k=12 d=111 words of that weight=11760
 results/codes/q4_n176_k12_d112.txt: q=4 n=176 k=12 d=112 words of that weight=17115
 results/codes/q4_n177_k12_d112.txt: q=4 n=177 k=12 d=112 words of that weight=5355
+results/codes/q3_n243_k13_d140.txt: q=3 n=243 k=13 d=140 words of that weight=2120
