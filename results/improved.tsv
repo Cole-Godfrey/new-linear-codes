@@ -1,0 +1,318 @@
+q	n	k	d	table_lower	table_upper	from	how	note
+2	90	24	27	26	32	q2_n91_k24_d28	puncture	known: largewit best known vol. 1, zenodo 25636039
+2	91	24	28	27	32	q2_n91_k24_d28	direct	known: largewit best known vol. 1, zenodo 25636039
+2	118	17	45	44	50	q2_n119_k17_d46	puncture	known: largewit best known vol. 1, zenodo 25636039
+2	119	17	46	45	50	q2_n119_k17_d46	direct	known: largewit best known vol. 1, zenodo 25636039
+2	171	21	65	64	73	q2_n171_k21_d65	direct	known: thomasabirached1/codetables-records-2026 (per kriebel list)
+2	172	21	66	64	74	q2_n172_k21_d66	direct	known: lincodeevolve (arxiv:2609.37056) (per kriebel list)
+2	173	21	66	64	74	q2_n173_k21_d66	direct	known: lincodeevolve (arxiv:2609.37056) (per kriebel list)
+2	174	21	66	65	74	q2_n174_k21_d66	direct	known: lincodeevolve (arxiv:2609.37056) (per kriebel list)
+2	175	21	67	66	75	q2_n175_k21_d67	direct	known: lincodeevolve (arxiv:2609.37056) (per kriebel list)
+2	176	21	68	66	76	q2_n176_k21_d68	direct	known: lincodeevolve (arxiv:2609.37056) (per kriebel list)
+2	177	21	68	66	76	q2_n177_k21_d68	direct	known: lincodeevolve (arxiv:2609.37056) (per kriebel list)
+2	178	21	68	67	76	q2_n178_k21_d68	direct	known: lincodeevolve (arxiv:2609.37056) (per kriebel list)
+2	185	19	73	72	81	q2_n185_k19_d73	direct	
+2	186	19	74	72	82	q2_n186_k19_d74	direct	
+2	187	19	74	73	82	q2_n187_k19_d74	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+2	188	22	71	70	80	q2_n189_k22_d72	puncture	known: lincodeevolve (arxiv:2609.37056) (per kriebel list)
+2	189	19	75	74	83	q2_n189_k19_d75	direct	known: largewit best known vol. 1, zenodo 25636039
+2	189	22	72	71	81	q2_n189_k22_d72	direct	known: lincodeevolve (arxiv:2609.37056) (per kriebel list)
+2	190	19	76	75	84	q2_n190_k19_d76	direct	known: li, li, sun arxiv 2612.07669
+2	192	19	77	76	86	q2_n192_k19_d77	direct	known: largewit best known vol. 1, zenodo 25636039
+2	193	19	78	76	86	q2_n193_k19_d78	direct	known: largewit best known vol. 1, zenodo 25636039
+2	194	19	78	76	86	q2_n194_k19_d78	direct	known: largewit best known vol. 1, zenodo 25636039
+2	195	19	78	77	86	q2_n195_k19_d78	direct	known: largewit best known vol. 1, zenodo 25636039
+2	196	19	79	78	86	q2_n196_k19_d79	direct	known: largewit best known vol. 1, zenodo 25636039
+2	197	18	81	80	88	q2_n197_k18_d81	direct	known: li, li, sun arxiv 2612.07669
+2	197	19	80	78	87	q2_n197_k19_d80	direct	known: largewit best known vol. 1, zenodo 25636039
+2	198	18	82	80	88	q2_n198_k18_d82	direct	known: li, li, sun arxiv 2612.07669
+2	198	19	80	79	88	q2_n198_k19_d80	direct	known: li, li, sun arxiv 2612.07669
+2	199	18	82	80	88	q2_n199_k18_d82	direct	known: li, li, sun arxiv 2612.07669
+2	199	19	81	80	88	q2_n199_k19_d81	direct	known: li, li, sun arxiv 2612.07669
+2	200	18	83	81	89	q2_n200_k18_d83	direct	known: li, li, sun arxiv 2612.07669
+2	200	19	82	80	88	q2_n200_k19_d82	direct	known: li, li, sun arxiv 2612.07669
+2	201	18	84	82	90	q2_n201_k18_d84	direct	known: li, li, sun arxiv 2612.07669
+2	201	19	82	80	88	q2_n201_k19_d82	direct	known: li, li, sun arxiv 2612.07669
+2	202	18	84	82	90	q2_n202_k18_d84	direct	known: li, li, sun arxiv 2612.07669
+2	202	19	82	80	89	q2_n202_k19_d82	direct	known: li, li, sun arxiv 2612.07669
+2	203	18	85	83	90	q2_n203_k18_d85	direct	known: li, li, sun arxiv 2612.07669
+2	203	19	83	81	90	q2_n203_k19_d83	direct	known: li, li, sun arxiv 2612.07669
+2	204	18	86	84	91	q2_n204_k18_d86	direct	known: li, li, sun arxiv 2612.07669
+2	204	19	84	82	90	q2_n204_k19_d84	direct	known: li, li, sun arxiv 2612.07669
+2	204	20	81	80	90	q2_n205_k20_d82	puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+2	205	18	86	84	92	q2_n205_k18_d86	direct	known: li, li, sun arxiv 2612.07669
+2	205	19	85	82	90	q2_n205_k19_d85	direct	known: li, li, sun arxiv 2612.07669
+2	205	20	82	80	90	q2_n205_k20_d82	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+2	206	18	87	85	92	q2_n206_k18_d87	direct	known: li, li, sun arxiv 2612.07669
+2	206	19	86	83	91	q2_n206_k19_d86	direct	known: li, li, sun arxiv 2612.07669
+2	206	20	82	80	90	q2_n205_k20_d82	pad	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+2	207	18	88	86	92	q2_n207_k18_d88	direct	known: li, li, sun arxiv 2612.07669
+2	207	19	87	84	92	q2_n207_k19_d87	direct	known: li, li, sun arxiv 2612.07669
+2	207	20	82	81	91	q2_n205_k20_d82	pad+pad	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+2	208	18	88	86	93	q2_n208_k18_d88	direct	known: li, li, sun arxiv 2612.07669
+2	208	19	88	84	92	q2_n208_k19_d88	direct	known: li, li, sun arxiv 2612.07669
+2	209	18	88	87	94	q2_n209_k18_d88	direct	known: li, li, sun arxiv 2612.07669
+2	209	19	88	84	92	q2_n209_k19_d88	direct	known: li, li, sun arxiv 2612.07669
+2	210	19	88	84	93	q2_n210_k19_d88	direct	known: li, li, sun arxiv 2612.07669
+2	211	19	88	84	94	q2_n210_k19_d88	pad	known: li, li, sun arxiv 2612.07669
+2	212	19	88	84	94	q2_n210_k19_d88	pad+pad	known: li, li, sun arxiv 2612.07669
+2	213	19	88	85	95	q2_n210_k19_d88	pad+pad+pad	known: li, li, sun arxiv 2612.07669
+2	213	20	85	84	94	q2_n215_k20_d87	puncture+puncture	known: thomasabirached1/codetables-records-2026 (per kriebel list)
+2	214	19	88	86	96	q2_n210_k19_d88	pad+pad+pad+pad	known: li, li, sun arxiv 2612.07669
+2	214	20	86	85	95	q2_n215_k20_d87	puncture	known: thomasabirached1/codetables-records-2026 (per kriebel list)
+2	214	25	79	78	92	q2_n215_k25_d80	puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+2	215	19	88	86	96	q2_n215_k19_d88	direct	known: li, li, sun arxiv 2612.07669
+2	215	20	87	86	96	q2_n215_k20_d87	direct	known: thomasabirached1/codetables-records-2026 (per kriebel list)
+2	215	25	80	79	92	q2_n215_k25_d80	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+2	216	19	88	87	96	q2_n215_k19_d88	pad	known: li, li, sun arxiv 2612.07669
+2	216	20	88	86	96	q2_n216_k20_d88	direct	known: thomasabirached1/codetables-records-2026 (per kriebel list)
+2	217	20	88	87	96	q2_n217_k20_d88	direct	known: thomasabirached1/codetables-records-2026 (per kriebel list)
+3	47	14	19	18	22	q3_n47_k14_d19	direct	
+3	50	13	22	21	25	q3_n50_k13_d22	direct	
+3	50	14	21	20	24	q3_n50_k14_d21	direct	
+3	50	15	20	19	24	q3_n50_k15_d20	direct	
+3	63	14	28	27	33	q3_n63_k14_d28	direct	
+3	64	15	28	27	33	q3_n64_k15_d28	direct	
+3	104	12	55	54	61	q3_n104_k12_d55	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	105	12	55	54	62	q3_n105_k12_d55	direct	known: largewit best known vol. 1, zenodo 25636039
+3	106	12	56	55	62	q3_n106_k12_d56	direct	known: largewit best known vol. 1, zenodo 25636039
+3	107	12	57	56	63	q3_n107_k12_d57	direct	known: largewit best known vol. 1, zenodo 25636039
+3	107	17	50	49	59	q3_n107_k17_d50	direct	known: largewit best known vol. 1, zenodo 25636039
+3	108	15	54	53	61	q3_n108_k15_d54	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	108	17	51	49	60	q3_n108_k17_d51	direct	known: largewit best known vol. 1, zenodo 25636039
+3	108	18	49	48	59	q3_n108_k18_d49	direct	known: largewit best known vol. 1, zenodo 25636039
+3	109	17	51	50	60	q3_n108_k17_d51	pad	known: largewit best known vol. 1, zenodo 25636039
+3	114	14	58	57	66	q3_n114_k14_d58	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	115	14	59	58	67	q3_n115_k14_d59	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	116	14	60	59	67	q3_n116_k14_d60	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	125	13	66	65	74	q3_n125_k13_d66	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	127	13	67	66	75	q3_n128_k13_d68	puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	128	12	70	69	77	q3_n130_k12_d72	puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+3	128	13	68	67	76	q3_n128_k13_d68	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	129	12	71	69	77	q3_n130_k12_d72	puncture	known: largewit best known vol. 1, zenodo 25636039
+3	129	13	69	68	76	q3_n129_k13_d69	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	130	12	72	70	78	q3_n130_k12_d72	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	131	12	72	71	79	q3_n130_k12_d72	pad	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	154	16	79	78	90	q3_n156_k16_d81	puncture+puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	155	16	80	79	91	q3_n156_k16_d81	puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	156	16	81	80	91	q3_n156_k16_d81	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	157	17	79	78	91	q3_n160_k17_d82	puncture+puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+3	158	17	80	79	91	q3_n160_k17_d82	puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+3	158	18	79	78	91	q3_n160_k18_d81	puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+3	159	17	81	80	92	q3_n160_k17_d82	puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	159	18	80	79	91	q3_n160_k18_d81	puncture	known: largewit best known vol. 1, zenodo 25636039
+3	160	17	82	81	93	q3_n160_k17_d82	direct	known: largewit best known vol. 1, zenodo 25636039
+3	160	18	81	80	92	q3_n160_k18_d81	direct	known: largewit best known vol. 1, zenodo 25636039
+3	161	15	85	84	96	q3_n161_k15_d85	direct	known: largewit best known vol. 1, zenodo 25636039
+3	161	17	83	82	93	q3_n161_k17_d83	direct	known: largewit best known vol. 1, zenodo 25636039
+3	162	15	86	85	96	q3_n162_k15_d86	direct	known: largewit best known vol. 1, zenodo 25636039
+3	162	17	84	83	94	q3_n162_k17_d84	direct	known: largewit best known vol. 1, zenodo 25636039
+3	164	15	87	86	98	q3_n164_k15_d87	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	165	13	91	90	100	q3_n165_k13_d91	direct	
+3	168	13	93	92	102	q3_n168_k13_d93	direct	known: quantavane / chen qt database (per kriebel list)
+3	168	17	86	85	98	q3_n168_k17_d86	direct	known: yu et al. 2026 (per kriebel list)
+3	169	17	87	86	99	q3_n169_k17_d87	direct	known: yu et al. 2026 (per kriebel list)
+3	171	15	91	90	102	q3_n171_k15_d91	direct	known: largewit best known vol. 1, zenodo 25636039
+3	172	11	100	99	107	q3_n172_k11_d100	direct	
+3	172	15	91	90	103	q3_n172_k15_d91	direct	known: largewit best known vol. 1, zenodo 25636039
+3	172	17	88	87	101	q3_n172_k17_d88	direct	known: yu et al. 2026 (arxiv:2608.18664) (per kriebel list)
+3	173	15	92	91	103	q3_n173_k15_d92	direct	known: largewit best known vol. 1, zenodo 25636039
+3	174	12	99	98	107	q3_n174_k12_d99	direct	
+3	174	15	93	92	104	q3_n174_k15_d93	direct	known: largewit best known vol. 1, zenodo 25636039
+3	175	13	97	96	106	q3_n175_k13_d97	direct	known: jeckside/nonbinary-linear-code-records, github (per kriebel list)
+3	175	15	94	93	105	q3_n176_k15_d95	puncture	
+3	176	13	98	97	107	q3_n176_k13_d98	direct	known: jeckside/nonbinary-linear-code-records, github (per kriebel list)
+3	176	14	96	95	106	q3_n176_k14_d96	direct	known: chen qt database (per kriebel list)
+3	176	15	95	93	105	q3_n176_k15_d95	direct	
+3	177	13	99	98	108	q3_n177_k13_d99	direct	known: jeckside/nonbinary-linear-code-records, github (per kriebel list)
+3	177	15	96	94	106	q3_n177_k15_d96	direct	
+3	178	13	99	98	108	q3_n178_k13_d99	direct	known: jeckside/nonbinary-linear-code-records, github (per kriebel list)
+3	178	15	96	95	107	q3_n178_k15_d96	direct	
+3	185	15	100	99	111	q3_n185_k15_d100	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	185	18	94	93	108	q3_n185_k18_d94	direct	known: largewit best known vol. 1, zenodo 25636039
+3	186	15	101	100	112	q3_n186_k15_d101	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	186	18	95	94	109	q3_n186_k18_d95	direct	known: largewit best known vol. 1, zenodo 25636039
+3	188	17	97	96	111	q3_n189_k18_d97	shorten	known: largewit best known vol. 1, zenodo 25636039
+3	189	17	98	97	112	q3_n190_k18_d98	shorten	known: largewit best known vol. 1, zenodo 25636039
+3	189	18	97	96	111	q3_n189_k18_d97	direct	known: largewit best known vol. 1, zenodo 25636039
+3	190	17	99	98	112	q3_n191_k18_d99	shorten	known: largewit best known vol. 1, zenodo 25636039
+3	190	18	98	96	111	q3_n190_k18_d98	direct	known: largewit best known vol. 1, zenodo 25636039
+3	191	17	99	98	113	q3_n191_k18_d99	subcode	known: largewit best known vol. 1, zenodo 25636039
+3	191	18	99	97	112	q3_n191_k18_d99	direct	known: largewit best known vol. 1, zenodo 25636039
+3	192	18	99	98	112	q3_n191_k18_d99	pad	known: largewit best known vol. 1, zenodo 25636039
+3	198	13	111	110	122	q3_n198_k13_d111	direct	known: largewit best known vol. 1, zenodo 25636039
+3	199	13	112	111	122	q3_n200_k13_d113	puncture	known: largewit best known vol. 1, zenodo 25636039
+3	200	13	113	112	123	q3_n200_k13_d113	direct	known: largewit best known vol. 1, zenodo 25636039
+3	201	13	114	113	124	q3_n201_k13_d114	direct	known: largewit best known vol. 1, zenodo 25636039
+3	204	13	115	114	127	q3_n204_k13_d115	direct	known: largewit best known vol. 1, zenodo 25636039
+3	208	13	118	117	128	q3_n208_k13_d118	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	209	13	119	117	129	q3_n209_k13_d119	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	210	13	120	118	129	q3_n210_k13_d120	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	211	13	120	119	130	q3_n211_k13_d120	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	214	13	121	120	132	q3_n214_k13_d121	direct	known: largewit best known vol. 1, zenodo 25636039
+3	215	13	122	121	133	q3_n215_k13_d122	direct	known: largewit best known vol. 1, zenodo 25636039
+3	216	13	123	122	133	q3_n216_k13_d123	direct	known: largewit best known vol. 1, zenodo 25636039
+3	217	13	123	122	134	q3_n216_k13_d123	pad	known: quantavane linear-codes registry (per kriebel list)
+3	220	13	125	124	136	q3_n220_k13_d125	direct	known: jeckside/nonbinary-linear-code-records, github (per kriebel list)
+3	221	13	126	125	137	q3_n221_k13_d126	direct	known: jeckside/nonbinary-linear-code-records, github (per kriebel list)
+3	223	13	127	126	138	q3_n224_k13_d128	puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	224	13	128	127	139	q3_n224_k13_d128	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+3	225	13	129	128	139	q3_n225_k13_d129	direct	known: largewit best known vol. 1, zenodo 25636039
+3	226	13	129	128	140	q3_n226_k13_d129	direct	known: github liuxiu025/linear-code-records-gf3-gf4
+3	227	13	129	128	141	q3_n227_k13_d129	direct	known: largewit best known vol. 1, zenodo 25636039
+3	243	13	139	138	151	q3_n243_k13_d139	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	39	10	20	19	22	q4_n39_k10_d20	direct	known: yu, zhu, discrete math. 2024
+4	49	13	23	22	28	q4_n49_k13_d23	direct	known: yu, zhu, discrete math. 2024
+4	50	13	24	23	28	q4_n50_k13_d24	direct	known: yu, zhu, discrete math. 2024
+4	50	14	23	22	28	q4_n50_k14_d23	direct	
+4	61	14	30	29	36	q4_n62_k15_d30	shorten	
+4	61	15	29	28	35	q4_n62_k15_d30	puncture	
+4	62	15	30	29	35	q4_n62_k15_d30	direct	
+4	71	15	35	34	42	q4_n71_k15_d35	direct	
+4	72	15	35	34	43	q4_n72_k15_d35	direct	
+4	73	15	36	35	43	q4_n73_k15_d36	direct	
+4	81	10	49	48	54	q4_n84_k10_d52	puncture+puncture+puncture	
+4	82	9	51	50	55	q4_n84_k10_d52	puncture+shorten	
+4	82	10	50	49	54	q4_n84_k10_d52	puncture+puncture	
+4	83	9	52	51	56	q4_n84_k10_d52	shorten	
+4	83	10	51	50	55	q4_n84_k10_d52	puncture	
+4	84	10	52	51	56	q4_n84_k10_d52	direct	
+4	107	10	67	66	73	q4_n107_k10_d67	direct	known: largewit best known vol. 1, zenodo 25636039
+4	108	10	68	67	73	q4_n108_k10_d68	direct	known: largewit best known vol. 1, zenodo 25636039
+4	126	12	77	76	85	q4_n126_k12_d77	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	131	15	75	74	85	q4_n131_k15_d75	direct	known: largewit best known vol. 1, zenodo 25636039
+4	132	15	76	75	86	q4_n132_k15_d76	direct	known: largewit best known vol. 1, zenodo 25636039
+4	134	11	83	82	91	q4_n134_k11_d83	direct	known: largewit best known vol. 1, zenodo 25636039
+4	135	11	84	83	92	q4_n135_k11_d84	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	136	11	85	84	93	q4_n136_k11_d85	direct	
+4	139	12	85	84	94	q4_n141_k12_d87	puncture+puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	140	12	86	85	95	q4_n141_k12_d87	puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	141	12	87	86	96	q4_n141_k12_d87	direct	
+4	141	14	82	81	93	q4_n143_k14_d84	puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+4	142	12	88	87	97	q4_n142_k12_d88	direct	
+4	142	14	83	82	94	q4_n143_k14_d84	puncture	known: largewit best known vol. 1, zenodo 25636039
+4	143	14	84	83	95	q4_n143_k14_d84	direct	known: largewit best known vol. 1, zenodo 25636039
+4	144	10	93	92	100	q4_n147_k10_d96	puncture+puncture+puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	145	10	94	93	101	q4_n147_k10_d96	puncture+puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	145	14	85	84	96	q4_n145_k14_d85	direct	known: largewit best known vol. 1, zenodo 25636039
+4	146	10	95	93	102	q4_n147_k10_d96	puncture	
+4	146	14	86	85	97	q4_n146_k14_d86	direct	known: largewit best known vol. 1, zenodo 25636039
+4	147	10	96	94	103	q4_n147_k10_d96	direct	
+4	147	14	87	86	98	q4_n147_k14_d87	direct	
+4	148	10	96	94	103	q4_n148_k10_d96	direct	
+4	148	14	88	87	99	q4_n148_k14_d88	direct	
+4	149	10	96	95	104	q4_n149_k10_d96	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	153	11	97	96	105	q4_n155_k11_d99	puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+4	154	11	98	96	106	q4_n155_k11_d99	puncture	known: largewit best known vol. 1, zenodo 25636039
+4	155	11	99	97	107	q4_n155_k11_d99	direct	
+4	156	10	101	100	109	q4_n156_k10_d101	direct	known: github faresfilms/new-linear-codes-gf4-gf5-gf7
+4	156	11	100	98	108	q4_n156_k11_d100	direct	
+4	157	10	102	101	110	q4_n157_k10_d102	direct	known: github faresfilms/new-linear-codes-gf4-gf5-gf7
+4	157	11	100	98	108	q4_n157_k11_d100	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	158	11	100	99	109	q4_n158_k11_d100	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	165	11	105	104	114	q4_n165_k11_d105	direct	known: largewit best known vol. 1, zenodo 25636039
+4	166	11	106	105	115	q4_n166_k11_d106	direct	known: largewit best known vol. 1, zenodo 25636039
+4	167	11	107	106	116	q4_n167_k11_d107	direct	known: largewit best known vol. 1, zenodo 25636039
+4	168	11	108	107	116	q4_n168_k11_d108	direct	known: largewit best known vol. 1, zenodo 25636039
+4	169	15	101	100	113	q4_n170_k15_d102	puncture	known: largewit best known vol. 1, zenodo 25636039
+4	170	15	102	101	114	q4_n170_k15_d102	direct	known: largewit best known vol. 1, zenodo 25636039
+4	171	15	103	102	114	q4_n171_k15_d103	direct	known: largewit best known vol. 1, zenodo 25636039
+4	172	15	104	102	115	q4_n172_k15_d104	direct	known: largewit best known vol. 1, zenodo 25636039
+4	173	10	113	112	122	q4_n173_k10_d113	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	173	15	104	103	116	q4_n173_k15_d104	direct	known: largewit best known vol. 1, zenodo 25636039
+4	174	10	114	113	123	q4_n174_k10_d114	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	174	16	102	101	116	q4_n174_k16_d102	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	175	10	115	114	124	q4_n175_k10_d115	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	176	10	116	114	124	q4_n176_k10_d116	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	176	15	105	104	118	q4_n176_k15_d105	direct	known: largewit best known vol. 1, zenodo 25636039
+4	177	10	116	115	125	q4_n177_k10_d116	direct	known: largewit best known vol. 1, zenodo 25636039
+4	179	14	109	108	122	q4_n179_k14_d109	direct	known: largewit best known vol. 1, zenodo 25636039
+4	180	14	110	108	122	q4_n180_k14_d110	direct	known: largewit best known vol. 1, zenodo 25636039
+4	181	13	113	112	124	q4_n182_k13_d114	puncture	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	181	14	110	109	123	q4_n180_k14_d110	pad	known: largewit best known vol. 1, zenodo 25636039
+4	182	13	114	112	125	q4_n182_k13_d114	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	183	13	114	113	126	q4_n183_k13_d114	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	184	13	115	113	126	q4_n184_k13_d115	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	185	13	115	114	127	q4_n185_k13_d115	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	191	12	121	120	132	q4_n191_k12_d121	direct	known: largewit best known vol. 1, zenodo 25636039
+4	191	13	119	118	132	q4_n191_k13_d119	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	191	14	117	116	130	q4_n192_k14_d118	puncture	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	192	13	120	119	132	q4_n192_k13_d120	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	192	14	118	117	131	q4_n192_k14_d118	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	198	13	124	123	137	q4_n198_k13_d124	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	200	14	124	123	137	q4_n200_k14_d124	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	201	9	137	136	144	q4_n204_k9_d140	puncture+puncture+puncture	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	202	9	138	136	145	q4_n204_k9_d140	puncture+puncture	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	203	9	139	137	145	q4_n204_k9_d140	puncture	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	204	9	140	138	146	q4_n204_k9_d140	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	205	9	140	139	147	q4_n205_k9_d140	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	205	10	137	136	146	q4_n205_k10_d137	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	206	10	138	136	147	q4_n206_k10_d138	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	207	10	138	136	147	q4_n207_k10_d138	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	207	12	133	132	144	q4_n210_k12_d136	puncture+puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+4	208	10	139	137	148	q4_n208_k10_d139	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	208	12	134	133	145	q4_n210_k12_d136	puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+4	209	10	140	138	149	q4_n209_k10_d140	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	209	12	135	134	145	q4_n210_k12_d136	puncture	known: largewit best known vol. 1, zenodo 25636039
+4	210	10	140	138	150	q4_n210_k10_d140	direct	known: ignaciobolivarcenteno/linear-code-records (zenodo 23989998) (per kriebel list)
+4	210	12	136	135	146	q4_n210_k12_d136	direct	known: largewit best known vol. 1, zenodo 25636039
+4	211	10	140	139	150	q4_n211_k10_d140	direct	known: largewit best known vol. 1, zenodo 25636039
+4	212	10	141	140	151	q4_n212_k10_d141	direct	known: largewit best known vol. 1, zenodo 25636039
+4	213	10	142	141	152	q4_n213_k10_d142	direct	known: largewit best known vol. 1, zenodo 25636039
+4	214	10	143	141	153	q4_n214_k10_d143	direct	
+4	215	10	144	142	153	q4_n215_k10_d144	direct	
+4	216	10	144	143	154	q4_n216_k10_d144	direct	known: largewit best known vol. 1, zenodo 25636039
+4	218	10	145	144	156	q4_n218_k10_d145	direct	known: largewit best known vol. 1, zenodo 25636039
+4	219	10	146	145	156	q4_n219_k10_d146	direct	known: largewit best known vol. 1, zenodo 25636039
+4	229	10	154	153	164	q4_n229_k10_d154	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	230	10	155	154	165	q4_n230_k10_d155	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+4	231	10	156	155	165	q4_n231_k10_d156	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+5	50	9	30	29	34	q5_n50_k9_d30	direct	known: yu, zhu, discrete math. 2024
+5	54	9	33	32	37	q5_n54_k9_d33	direct	known: verifyhash, zenodo record 25123506 (2026-12-12) (per kriebel list)
+5	64	10	39	38	44	q5_n64_k10_d39	direct	known: vidigoat/optimization-records (per kriebel list)
+5	67	12	38	37	45	q5_n67_k12_d38	direct	known: vidigoat/optimization-records (per kriebel list)
+5	68	12	39	38	45	q5_n68_k12_d39	direct	known: vidigoat/optimization-records (per kriebel list)
+5	69	12	39	38	46	q5_n68_k12_d39	pad	known: vidigoat/optimization-records (per kriebel list)
+5	80	9	52	51	57	q5_n80_k9_d52	direct	known: loop studio (per kriebel list)
+5	81	10	51	50	57	q5_n81_k10_d51	direct	known: vidigoat/optimization-records (per kriebel list)
+5	82	10	52	51	58	q5_n82_k10_d52	direct	known: vidigoat/optimization-records (per kriebel list)
+5	104	12	65	64	73	q5_n104_k12_d65	direct	known: largewit best known vol. 1, zenodo 25636039
+7	51	10	31	30	36	q7_n51_k10_d31	direct	known: arifuddin, ahraz, zenodo record 24146084 (2026-11-11) (per kriebel list)
+7	52	10	32	31	37	q7_n52_k10_d32	direct	known: arifuddin, ahraz, zenodo record 24146084 (2026-11-11) (per kriebel list)
+7	76	10	51	50	57	q7_n76_k10_d51	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+7	77	8	55	54	60	q7_n77_k8_d55	direct	known: cochinescu arxiv 2611.14433
+7	78	8	56	55	61	q7_n78_k8_d56	direct	known: cochinescu arxiv 2611.14433
+7	97	8	71	70	77	q7_n97_k8_d71	direct	known: cochinescu arxiv 2611.14433
+7	98	8	72	71	78	q7_n98_k8_d72	direct	known: cochinescu github linear-code-records
+7	98	10	68	67	76	q7_n98_k10_d68	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	29	7	19	18	21	q8_n30_k7_d20	puncture	
+8	30	7	20	19	21	q8_n30_k7_d20	direct	
+8	85	6	67	66	71	q8_n85_k6_d67	direct	known: cochinescu arxiv 2611.14433
+8	86	6	68	67	72	q8_n86_k6_d68	direct	known: cochinescu arxiv 2611.14433
+8	86	8	63	62	69	q8_n86_k8_d63	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	87	8	64	63	70	q8_n87_k8_d64	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	88	7	67	66	72	q8_n88_k7_d67	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	92	7	70	69	75	q8_n92_k7_d70	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	92	8	68	67	74	q8_n92_k8_d68	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	93	7	71	70	76	q8_n93_k7_d71	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	94	8	69	68	76	q8_n94_k8_d69	direct	known: cochinescu arxiv 2611.14433
+8	95	8	70	69	77	q8_n95_k8_d70	direct	known: cochinescu arxiv 2611.14433
+8	103	8	77	76	84	q8_n105_k8_d79	puncture+puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	104	8	78	77	85	q8_n105_k8_d79	puncture	known: github eulari/codetables-linear-codes
+8	105	8	79	78	86	q8_n105_k8_d79	direct	known: github eulari/codetables-linear-codes
+8	106	7	82	81	88	q8_n106_k7_d82	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	107	7	83	82	88	q8_n107_k7_d83	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	107	8	80	79	88	q8_n107_k8_d80	direct	known: loop studio (per kriebel list)
+8	108	8	81	80	88	q8_n108_k8_d81	direct	known: loop studio (per kriebel list)
+8	110	7	85	84	91	q8_n110_k7_d85	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	120	8	91	90	99	q8_n126_k8_d97	puncture+puncture+puncture+puncture+puncture+puncture	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+8	121	8	92	91	100	q8_n126_k8_d97	puncture+puncture+puncture+puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+8	122	8	93	92	101	q8_n126_k8_d97	puncture+puncture+puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+8	123	8	94	93	102	q8_n126_k8_d97	puncture+puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+8	124	8	95	94	103	q8_n126_k8_d97	puncture+puncture	known: largewit best known vol. 1, zenodo 25636039
+8	125	8	96	95	104	q8_n126_k8_d97	puncture	known: largewit best known vol. 1, zenodo 25636039
+8	126	8	97	96	104	q8_n126_k8_d97	direct	known: largewit best known vol. 1, zenodo 25636039
+8	127	10	93	92	104	q8_n127_k10_d93	direct	known: github eulari/codetables-linear-codes
+8	128	10	94	93	104	q8_n128_k10_d94	direct	
+9	110	8	84	83	91	q9_n110_k8_d84	direct	known: crawford tier 1 (zenodo 10.5281/zenodo.24865344) (per kriebel list)
+9	112	9	84	83	92	q9_n112_k9_d84	direct	known: github eulari/codetables-linear-codes

@@ -1,0 +1,8 @@
+build/
+*.o
+.DS_Store
+__pycache__/
+data/raw/
+data/bounds/
+data/frontier/
+results/local/
